@@ -262,6 +262,8 @@ def main(argv=None):
             root = git(["rev-parse", "--show-toplevel"]).strip()
             allow_path = allow_path or os.path.join(root, ".commit-craft-allow")
             if a.range:
+                if a.range.startswith("-"):  # git would read it as an option (--output=FILE)
+                    raise RuntimeError(f"invalid range: {a.range}")
                 text, source = git(["diff", "--no-color", "--no-ext-diff", "-U0", a.range]), a.range
             else:
                 text = git(["diff", "--cached", "--no-color", "--no-ext-diff", "-U0"])

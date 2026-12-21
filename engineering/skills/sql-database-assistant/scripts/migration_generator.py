@@ -422,7 +422,8 @@ Examples:
                 f.write(migration.up)
             print(f"Migration written to {args.output}")
             if migration.down:
-                down_path = args.output.replace(".sql", "_down.sql")
+                root, ext = os.path.splitext(args.output)
+                down_path = f"{root}_down{ext}"
                 with open(down_path, "w") as f:
                     f.write(migration.down)
                 print(f"Rollback written to {down_path}")

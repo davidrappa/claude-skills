@@ -633,7 +633,11 @@ def main():
         
         if args.format in ["text", "both"]:
             human_plan = planner.generate_human_readable_plan(plan)
-            text_output = args.output.replace('.json', '.txt') if args.output else None
+            text_output = args.output
+            if args.output and args.output.endswith('.json'):
+                text_output = args.output[:-len('.json')] + '.txt'
+            elif args.output and args.format == "both":
+                text_output = args.output + '.txt'  # never overwrite the JSON just written
             if text_output:
                 with open(text_output, 'w') as f:
                     f.write(human_plan)

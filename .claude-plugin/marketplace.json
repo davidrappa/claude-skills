@@ -7,7 +7,7 @@
       "name": "engineering-advanced-skills",
       "source": "./engineering",
       "description": "Contrato e testes de API, SQL e migrations, spec, focused-fix, feature flags, release mobile, commits, forense de agentes e auditoria de skills.",
-      "version": "2.14.24-slim.1",
+      "version": "2.14.24-slim.2",
       "author": { "name": "Alireza Rezvani" },
       "category": "development"
     },

@@ -1,7 +1,7 @@
 {
   "name": "engineering-advanced-skills",
   "description": "Skills avançadas de engenharia (fork enxuto de alirezarezvani/claude-skills).",
-  "version": "2.14.24-slim.1",
+  "version": "2.14.24-slim.2",
   "author": { "name": "Alireza Rezvani", "url": "https://alirezarezvani.com" },
   "repository": "https://github.com/alirezarezvani/claude-skills",
   "license": "MIT",

@@ -177,6 +177,8 @@ def git(args):
 
 
 def commits_in(rng):
+    if rng.startswith("-"):  # git would read it as an option (--output=FILE)
+        raise RuntimeError(f"invalid range: {rng}")
     raw = git(["log", "--reverse", "--no-merges", "--format=%x1e%H%x1f%B%x1f", "--numstat", rng])
     commits = []
     for chunk in raw.split("\x1e")[1:]:
