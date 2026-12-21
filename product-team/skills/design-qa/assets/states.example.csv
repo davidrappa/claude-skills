@@ -1,0 +1,18 @@
+surface,kind,state,status,evidence,note
+Lista de compras,data_view,loading,DONE,shots/compras-loading.png,
+Lista de compras,data_view,empty,MISSING,,
+Lista de compras,data_view,error,PARTIAL,,só toast; lista fica em branco
+Lista de compras,data_view,populated,DONE,shots/compras.png,
+Lista de compras,data_view,long_content,DONE,shots/compras-200-pedidos.png,
+Comprar novamente,action,default,DONE,story:BuyAgainButton/Default,
+Comprar novamente,action,hover,NA,,app nativo sem mouse
+Comprar novamente,action,focus_visible,NA,,app nativo sem teclado
+Comprar novamente,action,disabled,NA,,botão sempre habilitado
+Comprar novamente,action,busy,DONE,test:mostra loading ao abrir a loja,
+Comprar novamente,action,failure,MISSING,,
+Logo da loja,media,loading,DONE,story:StoreLogo/Loading,
+Logo da loja,media,error,DONE,story:StoreLogo/Fallback,
+Logo da loja,media,populated,DONE,story:StoreLogo/Default,
+Tela de compras,page,narrow_320,DONE,shots/compras-iphone-se.png,
+Tela de compras,page,wide_1440,NA,,app só celular
+Tela de compras,page,long_content,DONE,shots/compras-nome-longo.png,

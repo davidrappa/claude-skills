@@ -1,7 +1,7 @@
 {
   "name": "davidrappa-skills",
   "owner": { "name": "David Rappa" },
-  "description": "Fork enxuto de alirezarezvani/claude-skills com 15 skills de engenharia.",
+  "description": "Fork enxuto de alirezarezvani/claude-skills com 15 skills de engenharia e 2 de design.",
   "plugins": [
     {
       "name": "engineering-advanced-skills",
@@ -18,6 +18,14 @@
       "version": "2.14.11-slim.1",
       "author": { "name": "Alireza Rezvani" },
       "category": "development"
+    },
+    {
+      "name": "product-skills",
+      "source": "./product-team",
+      "description": "Revisão de tela contra a HIG da Apple e checagem de acabamento e estados antes de dar a UI como pronta.",
+      "version": "2.14.11-slim.1",
+      "author": { "name": "Alireza Rezvani" },
+      "category": "design"
     }
   ]
 }
